@@ -1,0 +1,6 @@
+{
+  "name": "APOCALIPSIS",
+  "description": "Sandbox isométrico de supervivencia, simulación social, conocimiento y legado postapocalíptico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
